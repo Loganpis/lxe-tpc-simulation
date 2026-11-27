@@ -1,0 +1,20 @@
+REPOSITORY LICENSES
+
+This repository contains material under multiple licenses.
+
+1. Original Python analysis and reproduction code:
+   MIT License (licenses/MIT.txt).
+
+2. Geant4-derived C++ implementations and associated upstream files:
+   Geant4 Software License (licenses/Geant4-LICENSE.txt).
+
+3. Original simulation datasets, technical report, scientific figures,
+   and numerical tables:
+   Creative Commons Attribution 4.0 International
+   (licenses/CC-BY-4.0.txt).
+
+Third-party material remains subject to its applicable original
+license. No third-party software dependency is relicensed by this
+repository.
+
+See NOTICE.md for attribution and additional information.

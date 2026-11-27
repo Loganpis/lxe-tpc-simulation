@@ -1,0 +1,13 @@
+# Stage 2 — LXe detector visualization
+
+/gun/particle gamma
+/gun/energy 1 MeV
+/gun/position 0 0 -15 cm
+/gun/direction 0 0 1
+
+/tracking/storeTrajectory 1
+/vis/scene/endOfEventAction accumulate
+
+# Run 20 events for visualization
+/run/beamOn 20
+/vis/viewer/flush

@@ -1,0 +1,4 @@
+/random/setSeeds 1022026 8172635
+/run/initialize
+/run/printProgress 1000
+/run/beamOn 5000

@@ -1,0 +1,12 @@
+/process/em/fluo true
+/process/em/auger true
+/process/em/deexcitationIgnoreCut true
+
+/run/initialize
+
+/gun/particle gamma
+/gun/energy 1 MeV
+/gun/position 0 0 0 mm
+/gun/direction 0 0 1
+
+/run/beamOn 1000

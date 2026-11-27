@@ -1,0 +1,16 @@
+# Stage 1: Monoenergetic gamma-ray transport
+
+/run/initialize
+
+/control/verbose 1
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+
+# Primary particle
+/gun/particle gamma
+/gun/energy 1 MeV
+/gun/direction 0 0 1
+
+# Simulate 1000 gamma rays
+/run/beamOn 1000

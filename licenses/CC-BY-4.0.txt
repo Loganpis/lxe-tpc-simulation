@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International
+
+Copyright (c) 2026 Logan Peschieras
+
+The original simulation datasets, technical report, scientific
+figures, and numerical tables authored for this project are licensed
+under the Creative Commons Attribution 4.0 International license.
+
+License:
+https://creativecommons.org/licenses/by/4.0/
+
+Full legal text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+Logan Peschieras (2026).
+Monte Carlo Simulation and Space-Time Event Classification
+in a Dual-Phase Liquid Xenon Detector.
+
+This notice does not relicense third-party material.

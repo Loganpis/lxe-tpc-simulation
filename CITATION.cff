@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite this project."
+title: "Monte Carlo Simulation and Space-Time Event Classification in a Dual-Phase Liquid Xenon Detector"
+type: software
+authors:
+  - family-names: Peschieras
+    given-names: Logan
+version: "1.0.0"
+abstract: >
+  A Monte Carlo simulation and detector-response analysis of
+  internal and external gamma-ray backgrounds in a simplified
+  dual-phase liquid xenon detector, including space-time
+  multi-site event classification and fiducial selection.
+keywords:
+  - Geant4
+  - NEST
+  - ROOT
+  - liquid xenon
+  - time projection chamber
+  - Monte Carlo simulation
+  - event reconstruction
+  - background rejection
+  - astroparticle physics
